@@ -20,3 +20,5 @@ run command:
         '''
         os.nice(-20) # makes this process almost real-time priority
 ```
+
+But then it requires `sudo` to run BMI experiment.
